@@ -1,0 +1,16 @@
+httpx
+beautifulsoup4
+lxml
+sqlmodel
+aiosqlite
+greenlet
+pydantic-settings
+chromadb
+langchain
+langchain-core
+langchain-openai
+langchain-text-splitters
+gspread
+fastapi
+uvicorn
+pytest
